@@ -1,0 +1,41 @@
+{
+  "variable_lisa_gistar": "pct_beyond_5km",
+  "weights": "Queen contiguity, row-standardised",
+  "permutations": 999,
+  "moran_pct_beyond_5km": {
+    "I": 0.12233566843455619,
+    "EI": -0.034482758620689655,
+    "p_sim": 0.083,
+    "z_sim": 1.4551752455597573
+  },
+  "moran_mean_travel_min": {
+    "I": 0.1980199006046441,
+    "EI": -0.034482758620689655,
+    "p_sim": 0.025,
+    "z_sim": 2.098238918014162
+  },
+  "lisa_counts": {
+    "Not significant": 26,
+    "High-High": 2,
+    "High-Low": 1,
+    "Low-Low": 1
+  },
+  "gistar_counts": {
+    "Not significant": 26,
+    "Hotspot (poor access)": 2,
+    "Coldspot (better access)": 2
+  },
+  "n_underserved_wards": 9,
+  "underserved_wards": [
+    "Kiima Kiu/Kalanzoni",
+    "Masongaleni",
+    "Thange",
+    "Mtito Andei",
+    "Nguumo",
+    "Kiteta/Kisau",
+    "Kikumbulyu South",
+    "Kikumbulyu North",
+    "Ivingoni/Nzambani"
+  ],
+  "underserved_population": 335635.6890700524
+}

@@ -1,0 +1,30 @@
+{
+  "crs_storage": "EPSG:4326",
+  "crs_analysis": "EPSG:21037",
+  "n_wards": 30,
+  "n_subcounties": 6,
+  "n_facilities": 215,
+  "n_population_cells": 645062,
+  "worldpop_2025_sum": 1068143.2252562144,
+  "knbs_2019": {
+    "county": "Makueni",
+    "population": 987653,
+    "male": 489691,
+    "female": 497942,
+    "households": 244669,
+    "area_km2": 8177,
+    "density": 121,
+    "source": "KNBS 2019 Kenya Population and Housing Census, Volume I"
+  },
+  "county_area_km2": 7984.090882169028,
+  "n_road_edges": 99108,
+  "facilities": {
+    "maina_makueni_rows": 198,
+    "maina_with_coordinates": 196,
+    "kmhfl_2017_makueni": 236,
+    "kmhfl_name_matches": 154,
+    "osm_facilities_added": 20,
+    "analysis_facilities": 215,
+    "access_network_facilities": 198
+  }
+}
